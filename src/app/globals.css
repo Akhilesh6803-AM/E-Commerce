@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-neo-bg text-neo-black font-sans selection:bg-neo-yellow selection:text-neo-black;
+  }
+}
+
+@layer utilities {
+  .neo-box {
+    @apply border-4 border-neo-black bg-white shadow-neo transition-all duration-300;
+  }
+  .neo-box-hover {
+    @apply hover:translate-x-[-4px] hover:translate-y-[-4px] hover:shadow-neo-hover;
+  }
+  .neo-button {
+    @apply neo-box neo-box-hover px-6 py-3 font-bold uppercase tracking-wider active:translate-x-0 active:translate-y-0 active:shadow-neo-sm;
+  }
+  .hide-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .hide-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
